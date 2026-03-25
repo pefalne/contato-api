@@ -74,6 +74,20 @@ Os testes foram realizados utilizando o Postman.
 
 ---
 
+## 📦 Collection do Postman
+
+### A collection utilizada para testar os endpoints da API está disponível no projeto:
+
+    contato.postman_collection.json
+
+- Para utilizar:
+
+Abra o Postman
+Clique em Import
+Selecione o arquivo da collection
+Execute as requisições
+
+---
 ## 📁 Estrutura do Projeto
 
 

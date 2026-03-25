@@ -1,0 +1,87 @@
+{
+  "info": {
+    "_postman_id": "317dd59f-3b29-44e5-8512-6bb97f8e79fa",
+    "name": "contato",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52955067",
+    "_collection_link": "https://go.postman.co/collection/52955067-317dd59f-3b29-44e5-8512-6bb97f8e79fa?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Consultar Contato",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/contato",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "contato"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Criar Contato",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/contato",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "contato"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Atualizar Contato",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/contato",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "contato"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Excluir Usuário",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/contato",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "contato"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
