@@ -1,3 +1,5 @@
+> Repositório migrado de `pedroalves-ads-uninassau` para `pefalne` em 01/12/2026, com todo o histórico de commits.
+
 # 📇 API de Contatos - Spring Boot
 
 Projeto desenvolvido para a disciplina de **Back-End Frameworks**, ministrada pela professora **Juliana Mafra**, no curso de **Análise e Desenvolvimento de Sistemas** da **UNINASSAU Caruaru (3º período B)**.
