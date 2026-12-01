@@ -2,6 +2,8 @@
 
 # 📇 API de Contatos - Spring Boot
 
+[![CI](https://img.shields.io/github/actions/workflow/status/pefalne/contato-api/ci.yml?branch=main&label=CI)](https://github.com/pefalne/contato-api/actions/workflows/ci.yml) [![CodeQL](https://img.shields.io/github/actions/workflow/status/pefalne/contato-api/codeql.yml?branch=main&label=CodeQL)](https://github.com/pefalne/contato-api/actions/workflows/codeql.yml)
+
 Projeto desenvolvido para a disciplina de **Back-End Frameworks**, ministrada pela professora **Juliana Mafra**, no curso de **Análise e Desenvolvimento de Sistemas** da **UNINASSAU Caruaru (3º período B)**.
 
 O objetivo do projeto é implementar uma API REST simples com operações básicas (CRUD).
