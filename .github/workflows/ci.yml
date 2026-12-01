@@ -28,7 +28,7 @@ jobs:
           distribution: temurin
           java-version: ${{ matrix.java }}
           cache: maven
-      - run: ./mvnw -B verify
+      - run: sh ./mvnw -B verify
         shell: bash
 
   tudo-certo:
